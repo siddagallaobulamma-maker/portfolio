@@ -1,0 +1,99 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+section {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    color: #0077b6;
+    text-align: center;
+}
+
+#about img {
+    display: block;
+    margin: 20px auto;
+    width: 200px;
+    border-radius: 50%;
+}
+
+/* Skills */
+#skills ul {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+}
+
+#skills li {
+    background: #caf0f8;
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+/* Projects */
+.project {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.project img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* Resume */
+#resume a {
+    display: block;
+    text-align: center;
+    color: white;
+    background: #0077b6;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    width: 200px;
+    margin: 20px auto;
+}
+
+#resume a:hover {
+    background: #023e8a;
+}
+
+/* Contact */
+#contact p {
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
